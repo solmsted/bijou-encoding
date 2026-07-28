@@ -1,0 +1,53 @@
+{
+    "author": "Steven Olmsted <steven.olm@gmail.com>",
+    "bugs": "https://github.com/solmsted/bijou-encoding/issues",
+    "dependencies": {
+        "isotropic-error": "~0.14.0"
+    },
+    "description": "Bijou is a bijective variable length encoding that is canonical by construction",
+    "devDependencies": {
+        "isotropic-dev-dependencies": "~0.4.0"
+    },
+    "engines": {
+        "node": "^26.5.0",
+        "npm": "^11.17.0"
+    },
+    "files": [
+        "lib"
+    ],
+    "homepage": "https://github.com/solmsted/bijou-encoding",
+    "keywords": [
+        "bigint",
+        "bijective",
+        "bijou",
+        "bijou64",
+        "binary",
+        "canonical",
+        "codec",
+        "decode",
+        "decoding",
+        "encode",
+        "encoding",
+        "format",
+        "serialization",
+        "string",
+        "tag-byte",
+        "unicode",
+        "varint",
+        "variable byte encoding"
+    ],
+    "license": "Zlib",
+    "main": "lib/bijou-encoding.js",
+    "name": "bijou-encoding",
+    "repository": "github:solmsted/bijou-encoding",
+    "scripts": {
+        "lint": "eslint eslint.config.js lib test",
+        "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",
+        "prepare": "node ./node_modules/isotropic-dev-dependencies/lib/install-git-hooks.js",
+        "prepublishOnly": "npm test",
+        "pretest": "npm run lint",
+        "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
+    },
+    "type": "module",
+    "version": "1.0.0"
+}
